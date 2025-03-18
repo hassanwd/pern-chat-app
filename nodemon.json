@@ -1,0 +1,7 @@
+{
+    "exec": "ts-node backend/src/index.ts",
+    "watch": ["*.ts"],
+    "ext": "ts",
+    "ignore": ["node_modules"]
+  }
+  
